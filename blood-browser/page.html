@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf-8><title>Field Notes INDEX</title>
+<style>
+body{margin:0;background:#f6f4ed;color:#173c36;font:17px Arial}
+main{margin:44px 70px}header{border-bottom:1px solid #96a69b;padding-bottom:22px;letter-spacing:3px;font-size:13px}
+h1{font:54px Georgia;margin:32px 0 12px}p{line-height:1.55;max-width:640px}
+button,input{font:16px Arial;padding:12px 20px;border-radius:8px;border:1px solid #17473c}
+button{background:#17473c;color:white;cursor:pointer}input{margin-left:12px}
+article{margin-top:26px;border-top:1px solid #bdc6ba;padding:18px 0}
+b{font:28px Georgia}small{color:#54746c;margin-right:22px}
+</style>
+<main><header>FIELD NOTES &nbsp; / &nbsp; ISLANDS &nbsp; / &nbsp; INDEX</header>
+<h1>A walk along the coast</h1>
+<p>Follow the western path from the harbour to the lighthouse. Save the walk, type a note or scroll down to explore the stops.</p>
+<button id="save" onclick="this.textContent=this.textContent==='Saved'?'Save walk':'Saved'">Save walk</button><input placeholder="Add a note">
+<div id="list"></div></main>
+<script>
+let html='';
+for(let i=0;i<60;i++)html+='<article><small>STOP '+(i+1)+'</small><b>'+['The old harbour','Salt marsh','The headland','Lighthouse point'][i%4]+'</b><p>'+['Fishing boats come in with the morning tide.','Look for wading birds among the reeds.','The path turns west above a sheltered bay.','From here you can see the next island.'][i%4]+'</p></article>';
+document.getElementById('list').innerHTML=html
+</script>

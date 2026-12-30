@@ -1,0 +1,2 @@
+#!/bin/sh
+exec sandbox-exec -p '(version 1)(allow default)(deny file-write* (subpath "/Users"))(deny file-read* (subpath "/Users"))(allow file-read* (literal "'"$(pwd -P)"'/blood-browser"))(deny network-outbound (remote ip "*:*"))' ./blood-browser serve --cdp --remote-debugging-pipe --no-first-page --window-size=960,640
